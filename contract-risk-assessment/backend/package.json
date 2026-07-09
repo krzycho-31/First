@@ -1,0 +1,17 @@
+{
+  "name": "contract-risk-assessment-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Contract Risk Assessment MVP",
+  "type": "commonjs",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test validation/file-upload.test.js"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  }
+}
